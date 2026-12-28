@@ -1,0 +1,63 @@
+{
+  "Author": "siRo85",
+  "Name": "FiveM Commands Key",
+  "Description": "FiveMコマンドをUlanzi Studioデバイスから送信して実行します",
+  "Icon": "assets/icons/plugin.svg",
+  "Version": "1.1.0",
+  "Category": "Game",
+  "CodePath": "plugin/app.js",
+  "Type": "JavaScript",
+  "UUID": "com.ulanzi.ulanzistudio.fivemcommands",
+  "Actions": [
+    {
+      "Name": "Run FiveM / RedM Command",
+      "Icon": "assets/icons/action.svg",
+      "PropertyInspectorPath": "property-inspector/inspector.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Stage 1",
+          "Image": "assets/actions/stage-1.svg"
+        },
+        {
+          "Name": "Stage 2",
+          "Image": "assets/actions/stage-2.svg"
+        },
+        {
+          "Name": "Stage 3",
+          "Image": "assets/actions/stage-3.svg"
+        },
+        {
+          "Name": "Stage 4",
+          "Image": "assets/actions/stage-4.svg"
+        },
+        {
+          "Name": "Stage 5",
+          "Image": "assets/actions/stage-5.svg"
+        }
+      ],
+      "Tooltip": "Execute FiveM / RedM console commands",
+      "UUID": "com.ulanzi.ulanzistudio.fivemcommands.run",
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": [
+        ""
+      ]
+    }
+  ],
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "ApplicationsToMonitor": {
+    "windows": ["FiveM.exe", "RedM.exe"]
+  },
+  "Software": {
+    "MinVersion": "2.1.0"
+  }
+}

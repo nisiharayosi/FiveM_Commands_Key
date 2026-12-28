@@ -1,0 +1,12 @@
+{
+  "name": "fivem-commands-ulanzi",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check plugin/app.js && node --check property-inspector/inspector.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
